@@ -75,5 +75,7 @@ Prevents vote tampering while maintaining voter privacy.
 
 
 Mimics real-world ZK voting applications in governance and DAOs.
+<img width="1912" height="960" alt="image" src="https://github.com/user-attachments/assets/cec2383a-e0d7-41e4-9c50-04fcab86b917" />
+<img width="1917" height="958" alt="image" src="https://github.com/user-attachments/assets/79853db1-eeb1-437e-b13f-7ac6d7038df6" />
 
 # RESULT: 
